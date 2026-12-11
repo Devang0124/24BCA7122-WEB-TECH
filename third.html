@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up Form</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="third.css">
+</head>
+<body>
+
+    <div class="box">
+        <h2>Sign Up</h2>
+
+        <form>
+            <!-- Section 1 -->
+            <h3><span class="number">1</span> Your Basic Info</h3>
+
+            <p>
+                <label>Name:</label><br>
+                <input type="text" class="full-width">
+            </p>
+
+            <p>
+                <label>Email:</label><br>
+                <input type="email" class="full-width">
+            </p>
+
+            <p>
+                <label>Password:</label><br>
+                <input type="password" class="full-width">
+            </p>
+
+            <p>
+                <label>Age:</label><br>
+                <input type="radio" name="age"> Under 13<br>
+                <input type="radio" name="age"> Over 13
+            </p>
+
+            <!-- Section 2 -->
+            <h3><span class="number">2</span> Your Profile</h3>
+
+            <p>
+                <label>Bio:</label><br>
+                <textarea rows="3" class="full-width"></textarea>
+            </p>
+
+            <p>
+                <label>Job Role:</label><br>
+                <select class="full-width">
+                    <option>Front-End Developer</option>
+                    <option>Back-End Developer</option>
+                    <option>Full-Stack Developer</option>
+                    <option>UI/UX Designer</option>
+                </select>
+            </p>
+
+            <p>
+                <label>Interests:</label><br>
+                <input type="checkbox"> Development<br>
+                <input type="checkbox"> Design<br>
+                <input type="checkbox"> Business
+            </p>
+
+            <p>
+                <input type="submit" value="Sign Up" class="btn">
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+body {
+    background-color: #f4f7f8;
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    background-color: white;
+    width: 350px;
+    margin: 40px auto; /* Centers the form box */
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.number {
+    background-color: #5fcf80;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 50%; /* Makes the green badge round */
+    font-size: 14px;
+}
+
+.full-width {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    background-color: #e8eeef;
+    border: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #4bc970;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+}
