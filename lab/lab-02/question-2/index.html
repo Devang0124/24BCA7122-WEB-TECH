@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Account</title>
+    <!-- Font Awesome 4.7 via jsDelivr CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="form-header">
+            <h2>Create Account</h2>
+        </div>
+
+        <form class="form-body" id="create-account-form">
+            <!-- Row 1: First Name & Last Name with User Icons -->
+            <div class="row">
+                <div class="group">
+                    <label>First name *</label>
+                    <div class="icon-input">
+                        <i class="fa fa-user"></i>
+                        <input type="text" placeholder="enter your first name" required>
+                    </div>
+                </div>
+                <div class="group">
+                    <label>Last name</label>
+                    <div class="icon-input">
+                        <i class="fa fa-user"></i>
+                        <input type="text" placeholder="enter your last name">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Email with Mail Icon -->
+            <div class="group">
+                <label>Email*</label>
+                <div class="icon-input">
+                    <i class="fa fa-envelope"></i>
+                    <input type="email" placeholder="enter your email" required>
+                </div>
+            </div>
+
+            <!-- Row 3: Password & Confirm Password -->
+            <div class="row">
+                <div class="group">
+                    <label>Password *</label>
+                    <input type="password" placeholder="enter your password" required>
+                </div>
+                <div class="group">
+                    <label>Confirm Password *</label>
+                    <input type="password" placeholder="enter your password again" required>
+                </div>
+            </div>
+
+            <!-- Row 4: Gender & Hobbies -->
+            <div class="row">
+                <div class="group">
+                    <label>Gender:</label>
+                    <div class="inline-options">
+                        <label><input type="radio" name="gender"> Male</label>
+                        <label><input type="radio" name="gender"> Female</label>
+                    </div>
+                </div>
+                <div class="group">
+                    <label>Hobbies</label>
+                    <div class="inline-options">
+                        <label><input type="checkbox"> Music</label>
+                        <label><input type="checkbox"> Sports</label>
+                        <label><input type="checkbox"> Travel</label>
+                        <label><input type="checkbox"> Movies</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 5: Source of Income & Income Range -->
+            <div class="row">
+                <div class="group">
+                    <label>Source of Income</label>
+                    <select>
+                        <option>Employed</option>
+                        <option>Self-Employed</option>
+                        <option>Student</option>
+                    </select>
+                </div>
+                <div class="group">
+                    <label>Income</label>
+                    <div class="range-box">
+                        <input type="range" min="0" max="100" value="20" oninput="incomeVal.innerText = this.value + 'K'">
+                        <span class="badge" id="incomeVal">20K</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 6: Upload Profile Picture & Age -->
+            <div class="row">
+                <div class="group">
+                    <label>Upload Profile Picture</label>
+                    <input type="file" class="file-input">
+                </div>
+                <div class="group">
+                    <label>Age</label>
+                    <input type="number" value="18">
+                </div>
+            </div>
+
+            <!-- Row 7: Bio -->
+            <div class="group">
+                <label>Bio</label>
+                <textarea rows="4"></textarea>
+            </div>
+        </form>
+
+        <div class="form-footer">
+            <button type="submit" form="create-account-form">Create</button>
+        </div>
+    </div>
+
+</body>
+</html>

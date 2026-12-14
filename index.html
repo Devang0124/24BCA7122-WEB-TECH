@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24BCA7122 - Web Technologies</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --border: #334155;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-lab: #34d399;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            margin-bottom: 36px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+        }
+        h1 {
+            margin: 0 0 8px;
+            font-size: 1.9rem;
+        }
+        .subtitle {
+            margin: 0;
+            color: var(--muted);
+        }
+        .sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 22px;
+        }
+        .card h2 {
+            margin: 0 0 16px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .badge {
+            font-size: 0.72rem;
+            padding: 3px 8px;
+            border-radius: 999px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        .badge-lab { background: rgba(52, 211, 153, 0.15); color: var(--accent-lab); }
+        .badge-theory { background: rgba(56, 189, 248, 0.15); color: var(--accent); }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        li a {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 14px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text);
+            text-decoration: none;
+            transition: border-color 0.15s, transform 0.15s;
+        }
+        li a:hover {
+            border-color: var(--accent);
+            transform: translateY(-1px);
+        }
+        .meta {
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+        footer {
+            margin-top: 36px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.88rem;
+        }
+        footer a { color: var(--accent); text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Web Technologies Coursework</h1>
+            <p class="subtitle">24BCA7122 &bull; Devang Sachin Gupta</p>
+        </header>
+
+        <div class="sections">
+            <section class="card">
+                <h2><span class="badge badge-lab">Lab</span> Lab Sessions</h2>
+                <ul>
+                    <li>
+                        <a href="lab/lab-01/index.html">
+                            <span>Lab 01 &mdash; Personal Webpage</span>
+                            <span class="meta">05 Dec</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="lab/lab-01/form.html">
+                            <span>Lab 01 &mdash; Student Form</span>
+                            <span class="meta">05 Dec</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="lab/lab-02/question-1/index.html">
+                            <span>Lab 02 (Q1) &mdash; Login Form</span>
+                            <span class="meta">12 Dec</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="lab/lab-02/question-2/index.html">
+                            <span>Lab 02 (Q2) &mdash; Create Account Form</span>
+                            <span class="meta">12 Dec</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2><span class="badge badge-theory">Theory</span> Class Exercises</h2>
+                <ul>
+                    <li>
+                        <a href="theory/exercise-01/index.html">
+                            <span>Exercise 01 &mdash; HTML Table Layout</span>
+                            <span class="meta">11 Dec</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="theory/exercise-02/index.html">
+                            <span>Exercise 02 &mdash; Registration Form</span>
+                            <span class="meta">11 Dec</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="theory/exercise-03/index.html">
+                            <span>Exercise 03 &mdash; Sign Up Form</span>
+                            <span class="meta">11 Dec</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <footer>
+            View source on <a href="https://github.com/Devang0124/24BCA7122-WEB-TECH" target="_blank" rel="noopener">GitHub</a>
+        </footer>
+    </div>
+</body>
+</html>
