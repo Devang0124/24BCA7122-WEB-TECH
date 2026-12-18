@@ -29,7 +29,10 @@ Coursework repository containing all **Lab** sessions and **Theory** class exerc
     ├── exercise-02/
     │   ├── index.html
     │   └── style.css
-    └── exercise-03/
+    ├── exercise-03/
+    │   ├── index.html
+    │   └── style.css
+    └── exercise-04/
         ├── index.html
         └── style.css
 ```
@@ -54,3 +57,4 @@ Coursework repository containing all **Lab** sessions and **Theory** class exerc
 | **Exercise 01** | HTML Table Layout (`rowspan` / `colspan`) | 11 Dec 2026 | [`theory/exercise-01/`](theory/exercise-01/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/theory/exercise-01/) |
 | **Exercise 02** | Responsive Registration Form | 11 Dec 2026 | [`theory/exercise-02/`](theory/exercise-02/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/theory/exercise-02/) |
 | **Exercise 03** | Multi-Section Sign Up Form | 11 Dec 2026 | [`theory/exercise-03/`](theory/exercise-03/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/theory/exercise-03/) |
+| **Exercise 04** | Responsive Site using Bootstrap | 15 Dec 2026 | [`theory/exercise-04/`](theory/exercise-04/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/theory/exercise-04/) |
