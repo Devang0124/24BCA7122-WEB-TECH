@@ -16,13 +16,23 @@ Coursework repository containing all **Lab** sessions and **Theory** class exerc
 │   ├── lab-01/
 │   │   ├── index.html
 │   │   └── form.html
-│   └── lab-02/
+│   ├── lab-02/
+│   │   ├── question-1/
+│   │   │   ├── index.html
+│   │   │   └── style.css
+│   │   └── question-2/
+│   │       ├── index.html
+│   │       └── style.css
+│   └── lab-03/
 │       ├── question-1/
 │       │   ├── index.html
-│       │   └── style.css
+│       │   ├── style.css
+│       │   ├── script.js
+│       │   └── img1.jpg - img5.jpg
 │       └── question-2/
 │           ├── index.html
-│           └── style.css
+│           ├── style.css
+│           └── script.js
 └── theory/
     ├── exercise-01/
     │   └── index.html
@@ -47,6 +57,8 @@ Coursework repository containing all **Lab** sessions and **Theory** class exerc
 | **Lab 01** | Student Form | 05 Dec 2026 | [`lab/lab-01/form.html`](lab/lab-01/form.html) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/lab/lab-01/form.html) |
 | **Lab 02 (Q1)** | Login Form (HTML + CSS) | 12 Dec 2026 | [`lab/lab-02/question-1/`](lab/lab-02/question-1/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/lab/lab-02/question-1/) |
 | **Lab 02 (Q2)** | Create Account Form (HTML + CSS) | 12 Dec 2026 | [`lab/lab-02/question-2/`](lab/lab-02/question-2/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/lab/lab-02/question-2/) |
+| **Lab 03 (Q1)** | Expanding Cards (HTML + CSS + JS) | 19 Dec 2026 | [`lab/lab-03/question-1/`](lab/lab-03/question-1/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/lab/lab-03/question-1/) |
+| **Lab 03 (Q2)** | Content Placeholder (HTML + CSS + JS) | 19 Dec 2026 | [`lab/lab-03/question-2/`](lab/lab-03/question-2/) | [Live Link](https://devang0124.github.io/24BCA7122-WEB-TECH/lab/lab-03/question-2/) |
 
 ---
 
